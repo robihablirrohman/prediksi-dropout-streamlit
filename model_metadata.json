@@ -1,0 +1,569 @@
+{
+  "best_model_name": "Logistic Regression",
+  "labels": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "feature_order": [
+    "Marital status",
+    "Application mode",
+    "Application order",
+    "Course",
+    "Daytime/evening attendance",
+    "Previous qualification",
+    "Previous qualification (grade)",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Admission grade",
+    "Displaced",
+    "Educational special needs",
+    "Debtor",
+    "Tuition fees up to date",
+    "Gender",
+    "Scholarship holder",
+    "Age at enrollment",
+    "International",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Curricular units 2nd sem (credited)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (without evaluations)",
+    "Unemployment rate",
+    "Inflation rate",
+    "GDP"
+  ],
+  "nominal_cols": [
+    "Marital status",
+    "Application mode",
+    "Course",
+    "Previous qualification",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation"
+  ],
+  "num_cols": [
+    "Application order",
+    "Daytime/evening attendance",
+    "Previous qualification (grade)",
+    "Admission grade",
+    "Displaced",
+    "Educational special needs",
+    "Debtor",
+    "Tuition fees up to date",
+    "Gender",
+    "Scholarship holder",
+    "Age at enrollment",
+    "International",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Curricular units 2nd sem (credited)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (without evaluations)",
+    "Unemployment rate",
+    "Inflation rate",
+    "GDP"
+  ],
+  "metrics": [
+    {
+      "Model": "Logistic Regression",
+      "CV Macro F1 (mean)": 0.7088,
+      "Test Accuracy": 0.7243,
+      "Test Macro F1": 0.6876,
+      "Dropout Precision": 0.8143,
+      "Dropout Recall": 0.6796,
+      "Dropout F1": 0.7409
+    },
+    {
+      "Model": "Random Forest",
+      "CV Macro F1 (mean)": 0.6865,
+      "Test Accuracy": 0.7695,
+      "Test Macro F1": 0.6792,
+      "Dropout Precision": 0.8075,
+      "Dropout Recall": 0.7535,
+      "Dropout F1": 0.7796
+    },
+    {
+      "Model": "Extra Trees",
+      "CV Macro F1 (mean)": 0.6674,
+      "Test Accuracy": 0.7492,
+      "Test Macro F1": 0.6538,
+      "Dropout Precision": 0.811,
+      "Dropout Recall": 0.7254,
+      "Dropout F1": 0.7658
+    }
+  ],
+  "features": {
+    "Marital status": {
+      "type": "categorical",
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "default": 1
+    },
+    "Application mode": {
+      "type": "categorical",
+      "options": [
+        1,
+        2,
+        5,
+        7,
+        10,
+        15,
+        16,
+        17,
+        18,
+        26,
+        27,
+        39,
+        42,
+        43,
+        44,
+        51,
+        53,
+        57
+      ],
+      "default": 1
+    },
+    "Application order": {
+      "type": "int",
+      "min": 0,
+      "max": 9,
+      "default": 1
+    },
+    "Course": {
+      "type": "categorical",
+      "options": [
+        33,
+        171,
+        8014,
+        9003,
+        9070,
+        9085,
+        9119,
+        9130,
+        9147,
+        9238,
+        9254,
+        9500,
+        9556,
+        9670,
+        9773,
+        9853,
+        9991
+      ],
+      "default": 9500
+    },
+    "Daytime/evening attendance": {
+      "type": "binary",
+      "options": [
+        0,
+        1
+      ],
+      "default": 1
+    },
+    "Previous qualification": {
+      "type": "categorical",
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        12,
+        14,
+        15,
+        19,
+        38,
+        39,
+        40,
+        42,
+        43
+      ],
+      "default": 1
+    },
+    "Previous qualification (grade)": {
+      "type": "float",
+      "min": 95.0,
+      "max": 190.0,
+      "default": 133.1
+    },
+    "Nacionality": {
+      "type": "categorical",
+      "options": [
+        1,
+        2,
+        6,
+        11,
+        13,
+        14,
+        17,
+        21,
+        22,
+        24,
+        25,
+        26,
+        32,
+        41,
+        62,
+        100,
+        101,
+        103,
+        105,
+        108,
+        109
+      ],
+      "default": 1
+    },
+    "Mother's qualification": {
+      "type": "categorical",
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        14,
+        18,
+        19,
+        22,
+        26,
+        27,
+        29,
+        30,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "default": 1
+    },
+    "Father's qualification": {
+      "type": "categorical",
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        18,
+        19,
+        20,
+        22,
+        25,
+        26,
+        27,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "default": 37
+    },
+    "Mother's occupation": {
+      "type": "categorical",
+      "options": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        90,
+        99,
+        122,
+        123,
+        125,
+        131,
+        132,
+        134,
+        141,
+        143,
+        144,
+        151,
+        152,
+        153,
+        171,
+        173,
+        175,
+        191,
+        192,
+        193,
+        194
+      ],
+      "default": 9
+    },
+    "Father's occupation": {
+      "type": "categorical",
+      "options": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        90,
+        99,
+        101,
+        102,
+        103,
+        112,
+        114,
+        121,
+        122,
+        123,
+        124,
+        131,
+        132,
+        134,
+        135,
+        141,
+        143,
+        144,
+        151,
+        152,
+        153,
+        154,
+        161,
+        163,
+        171,
+        172,
+        174,
+        175,
+        181,
+        182,
+        183,
+        192,
+        193,
+        194,
+        195
+      ],
+      "default": 9
+    },
+    "Admission grade": {
+      "type": "float",
+      "min": 95.0,
+      "max": 190.0,
+      "default": 126.1
+    },
+    "Displaced": {
+      "type": "binary",
+      "options": [
+        0,
+        1
+      ],
+      "default": 1
+    },
+    "Educational special needs": {
+      "type": "binary",
+      "options": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "Debtor": {
+      "type": "binary",
+      "options": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "Tuition fees up to date": {
+      "type": "binary",
+      "options": [
+        0,
+        1
+      ],
+      "default": 1
+    },
+    "Gender": {
+      "type": "binary",
+      "options": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "Scholarship holder": {
+      "type": "binary",
+      "options": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "Age at enrollment": {
+      "type": "int",
+      "min": 17,
+      "max": 70,
+      "default": 20
+    },
+    "International": {
+      "type": "binary",
+      "options": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "Curricular units 1st sem (credited)": {
+      "type": "int",
+      "min": 0,
+      "max": 20,
+      "default": 0
+    },
+    "Curricular units 1st sem (enrolled)": {
+      "type": "int",
+      "min": 0,
+      "max": 26,
+      "default": 6
+    },
+    "Curricular units 1st sem (evaluations)": {
+      "type": "int",
+      "min": 0,
+      "max": 45,
+      "default": 8
+    },
+    "Curricular units 1st sem (approved)": {
+      "type": "int",
+      "min": 0,
+      "max": 26,
+      "default": 5
+    },
+    "Curricular units 1st sem (grade)": {
+      "type": "float",
+      "min": 0.0,
+      "max": 18.875,
+      "default": 12.29
+    },
+    "Curricular units 1st sem (without evaluations)": {
+      "type": "int",
+      "min": 0,
+      "max": 12,
+      "default": 0
+    },
+    "Curricular units 2nd sem (credited)": {
+      "type": "int",
+      "min": 0,
+      "max": 19,
+      "default": 0
+    },
+    "Curricular units 2nd sem (enrolled)": {
+      "type": "int",
+      "min": 0,
+      "max": 23,
+      "default": 6
+    },
+    "Curricular units 2nd sem (evaluations)": {
+      "type": "int",
+      "min": 0,
+      "max": 33,
+      "default": 8
+    },
+    "Curricular units 2nd sem (approved)": {
+      "type": "int",
+      "min": 0,
+      "max": 20,
+      "default": 5
+    },
+    "Curricular units 2nd sem (grade)": {
+      "type": "float",
+      "min": 0.0,
+      "max": 18.571428571428573,
+      "default": 12.2
+    },
+    "Curricular units 2nd sem (without evaluations)": {
+      "type": "int",
+      "min": 0,
+      "max": 12,
+      "default": 0
+    },
+    "Unemployment rate": {
+      "type": "float",
+      "min": 7.6,
+      "max": 16.2,
+      "default": 11.1
+    },
+    "Inflation rate": {
+      "type": "float",
+      "min": -0.8,
+      "max": 3.7,
+      "default": 1.4
+    },
+    "GDP": {
+      "type": "float",
+      "min": -4.06,
+      "max": 3.51,
+      "default": 0.32
+    }
+  }
+}
